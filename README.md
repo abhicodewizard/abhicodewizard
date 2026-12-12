@@ -27,7 +27,7 @@ End-to-end MIS analytics project on 8,000+ courier shipments tracking SLA compli
 Academic project (B.Tech) with a Python prototype: certificate-less signatures, multi-replica storage, Merkle-proof audits and a hash-chain audit ledger over simulated IoT sensor data. 23 unit tests and a detection-probability experiment.
 **Note:** educational prototype, not the full research scheme.
 
-###  [Olist E-Commerce & Order Analytics](github.com/abhicodewizard/olist-ecommerce-analysis)
+###  [Olist E-Commerce & Order Analytics](https://github.com/abhicodewizard/olist-ecommerce-analysis)
 * **Overview:** End-to-end 3-page Power BI dashboard (*Sales Overview*, *Customer*, *Delivery and Reviews*) built on relational order and item tables with custom DAX measures.
 * **Key Metrics Tracked:** Total Revenue (`$13.22M`), Delivered Orders (`96K`), Avg Order Value (`$137.04`), Avg Review Score (`4.16`), Late Delivery `%`, and Median Delivery Days.
 * **Tech Stack:** Power BI, DAX, Data Modeling, Data Visualization
